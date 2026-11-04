@@ -1,0 +1,8 @@
+# Library AI Agent — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# IBM watsonx.ai SDK (IBM Granite LLM)
+ibm-watsonx-ai>=1.0.0
+
+# Environment variable loader
+python-dotenv>=1.0.0
